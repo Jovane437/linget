@@ -1,0 +1,2 @@
+# linget
+Universal Package Manager
